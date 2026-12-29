@@ -1,0 +1,12 @@
+name: BenimTV
+options:
+  bundleIdPrefix: com.benimtv
+  deploymentTarget:
+    tvOS: "15.0"
+targets:
+  BenimTV:
+    type: application
+    platform: tvOS
+    sources:
+      - path: .
+        
